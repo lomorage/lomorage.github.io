@@ -14,6 +14,34 @@
 <link rel="stylesheet" href="/css/brand.css">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"How to Find an Old Photo Fast: Search by Scene, Person, Place or Text","description":"Stop scrolling through years of photos. Find any picture by describing the scene, by person, by place on a map, or by words inside the image — with private…","image":"https://lomorage.com/img/app/lomomobile-gallery.jpg","datePublished":"2026-11-25","dateModified":"2026-11-25","inLanguage":"en","mainEntityOfPage":"https://lomorage.com/blog/2026/11/25/find-old-photos-ai-search/","url":"https://lomorage.com/blog/2026/11/25/find-old-photos-ai-search/","keywords":"AI search, photo management, privacy, Lomorage","author":{"@type":"Organization","name":"Lomorage Team","url":"https://lomorage.com/"},"publisher":{"@type":"Organization","@id":"https://lomorage.com/#organization","name":"Lomorage","url":"https://lomorage.com/","logo":"https://lomorage.com/img/brand/memory-embrace-256.png","sameAs":["https://github.com/lomorage"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lomorage","item":"https://lomorage.com/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://lomorage.com/blog/"},{"@type":"ListItem","position":3,"name":"How to Find an Old Photo Fast: Search by Scene, Person, Place or Text","item":"https://lomorage.com/blog/2026/11/25/find-old-photos-ai-search/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I search my photos without uploading them to a cloud AI?","acceptedAnswer":{"@type":"Answer","text":"Yes. In Lomorage, AI search can run on your phone, with optional syncing of its results to your own server, so your photos don't need to be sent to a third-party cloud for analysis."}},{"@type":"Question","name":"Can I search for text inside photos, like receipts or screenshots?","acceptedAnswer":{"@type":"Answer","text":"Yes. Lomorage lets you search for words inside images, which is useful for screenshots, receipts, documents and signs."}},{"@type":"Question","name":"Does it work with large libraries?","acceptedAnswer":{"@type":"Answer","text":"Lomorage is optimized for collections of 18,000+ photos, and lets you browse by person, date or on a map."}}]}]}</script>
+<!-- Google Analytics 4 (WTAO Websites) + conversion events -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6T3BNE1S5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6T3BNE1S5T');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href || '';
+    var store = null;
+    if (href.indexOf('play.google.com') !== -1) store = 'google_play';
+    else if (href.indexOf('apps.apple.com') !== -1) store = 'app_store';
+    else if (href.indexOf('microsoft.com') !== -1 && href.indexOf('store') !== -1) store = 'microsoft_store';
+    if (store) {
+      gtag('event', 'store_click', {store: store, link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    } else if (/\.(exe|dmg|zip|msi)(\?|$)/i.test(href) || href.indexOf('/download') !== -1) {
+      gtag('event', 'download_click', {link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    }
+  });
+  document.addEventListener('copy', function () {
+    var text = String(window.getSelection() || '');
+    if (text.indexOf('install.ps1') !== -1 || text.indexOf('install.sh') !== -1) {
+      gtag('event', 'install_command_copy', {platform: text.indexOf('install.ps1') !== -1 ? 'windows' : 'mac', page_path: location.pathname});
+    }
+  });
+</script>
 </head>
 
 <body>

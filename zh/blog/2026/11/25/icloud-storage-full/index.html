@@ -14,6 +14,34 @@
 <link rel="stylesheet" href="/css/brand.css">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"iCloud 储存空间已满？不升级套餐的 5 个解决办法","description":"iCloud 空间满了怎么办？查看占用、清理旧设备备份和信息附件，并把照片图库搬到自己的硬盘，不必每月为扩容付费。","image":"https://lomorage.com/img/home/family.jpg","datePublished":"2026-11-25","dateModified":"2026-11-25","inLanguage":"zh-CN","mainEntityOfPage":"https://lomorage.com/zh/blog/2026/11/25/icloud-storage-full/","url":"https://lomorage.com/zh/blog/2026/11/25/icloud-storage-full/","keywords":"iCloud, iPhone, 照片备份, 手机空间","author":{"@type":"Organization","name":"Lomorage Team","url":"https://lomorage.com/"},"publisher":{"@type":"Organization","@id":"https://lomorage.com/#organization","name":"Lomorage","url":"https://lomorage.com/","logo":"https://lomorage.com/img/brand/memory-embrace-256.png","sameAs":["https://github.com/lomorage"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lomorage","item":"https://lomorage.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://lomorage.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"iCloud 储存空间已满？不升级套餐的 5 个解决办法","item":"https://lomorage.com/zh/blog/2026/11/25/icloud-storage-full/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"iCloud 储存空间满了会怎样？","acceptedAnswer":{"@type":"Answer","text":"新照片不再上传到 iCloud 照片，iCloud 设备备份停止，部分 App 无法同步。手机上已有的照片不会被删除，但不再受到 iCloud 的保护。"}},{"@type":"Question","name":"iCloud 空间主要被什么占用？","acceptedAnswer":{"@type":"Answer","text":"通常是照片，其次是 iPhone、iPad 的整机备份，然后是带附件的信息和 iCloud 云盘文件。可在 设置 > 你的名字 > iCloud > 管理账户储存空间 中查看。"}},{"@type":"Question","name":"关闭 iCloud 照片会删除我的照片吗？","acceptedAnswer":{"@type":"Answer","text":"不会立刻删除，但如果开启了“优化 iPhone 存储空间”，手机上可能只有缩略图。关闭前请先下载原图或备份到别处，并仔细阅读系统提示。"}}]}]}</script>
+<!-- Google Analytics 4 (WTAO Websites) + conversion events -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6T3BNE1S5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6T3BNE1S5T');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href || '';
+    var store = null;
+    if (href.indexOf('play.google.com') !== -1) store = 'google_play';
+    else if (href.indexOf('apps.apple.com') !== -1) store = 'app_store';
+    else if (href.indexOf('microsoft.com') !== -1 && href.indexOf('store') !== -1) store = 'microsoft_store';
+    if (store) {
+      gtag('event', 'store_click', {store: store, link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    } else if (/\.(exe|dmg|zip|msi)(\?|$)/i.test(href) || href.indexOf('/download') !== -1) {
+      gtag('event', 'download_click', {link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    }
+  });
+  document.addEventListener('copy', function () {
+    var text = String(window.getSelection() || '');
+    if (text.indexOf('install.ps1') !== -1 || text.indexOf('install.sh') !== -1) {
+      gtag('event', 'install_command_copy', {platform: text.indexOf('install.ps1') !== -1 ? 'windows' : 'mac', page_path: location.pathname});
+    }
+  });
+</script>
 </head>
 
 <body>

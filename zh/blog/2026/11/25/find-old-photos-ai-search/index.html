@@ -14,6 +14,34 @@
 <link rel="stylesheet" href="/css/brand.css">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"如何快速找到一张老照片：按场景、人物、地点或文字搜索","description":"别再一直往下翻了。描述场景、按人物、在地图上按地点，或搜索图片里的文字，用私密的本地 AI 快速找到任意一张照片。","image":"https://lomorage.com/img/app/lomomobile-gallery.jpg","datePublished":"2026-11-25","dateModified":"2026-11-25","inLanguage":"zh-CN","mainEntityOfPage":"https://lomorage.com/zh/blog/2026/11/25/find-old-photos-ai-search/","url":"https://lomorage.com/zh/blog/2026/11/25/find-old-photos-ai-search/","keywords":"AI搜索, 照片管理, 隐私, Lomorage","author":{"@type":"Organization","name":"Lomorage Team","url":"https://lomorage.com/"},"publisher":{"@type":"Organization","@id":"https://lomorage.com/#organization","name":"Lomorage","url":"https://lomorage.com/","logo":"https://lomorage.com/img/brand/memory-embrace-256.png","sameAs":["https://github.com/lomorage"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lomorage","item":"https://lomorage.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://lomorage.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"如何快速找到一张老照片：按场景、人物、地点或文字搜索","item":"https://lomorage.com/zh/blog/2026/11/25/find-old-photos-ai-search/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"不把照片上传到云端 AI，也能搜索吗？","acceptedAnswer":{"@type":"Answer","text":"可以。在 Lomorage 中，AI 搜索可以在手机上运行，并可选择把结果同步到自己的服务器，照片无需发送给第三方云端分析。"}},{"@type":"Question","name":"能搜索照片里的文字吗？比如小票或截图？","acceptedAnswer":{"@type":"Answer","text":"能。Lomorage 支持搜索图片中的文字，适合查找截图、小票、文件和路牌。"}},{"@type":"Question","name":"照片很多也能用吗？","acceptedAnswer":{"@type":"Answer","text":"Lomorage 针对 18,000 张以上的图库做了优化，支持按人物、日期或在地图上浏览。"}}]}]}</script>
+<!-- Google Analytics 4 (WTAO Websites) + conversion events -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6T3BNE1S5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6T3BNE1S5T');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href || '';
+    var store = null;
+    if (href.indexOf('play.google.com') !== -1) store = 'google_play';
+    else if (href.indexOf('apps.apple.com') !== -1) store = 'app_store';
+    else if (href.indexOf('microsoft.com') !== -1 && href.indexOf('store') !== -1) store = 'microsoft_store';
+    if (store) {
+      gtag('event', 'store_click', {store: store, link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    } else if (/\.(exe|dmg|zip|msi)(\?|$)/i.test(href) || href.indexOf('/download') !== -1) {
+      gtag('event', 'download_click', {link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    }
+  });
+  document.addEventListener('copy', function () {
+    var text = String(window.getSelection() || '');
+    if (text.indexOf('install.ps1') !== -1 || text.indexOf('install.sh') !== -1) {
+      gtag('event', 'install_command_copy', {platform: text.indexOf('install.ps1') !== -1 ? 'windows' : 'mac', page_path: location.pathname});
+    }
+  });
+</script>
 </head>
 
 <body>

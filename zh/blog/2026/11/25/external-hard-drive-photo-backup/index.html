@@ -14,6 +14,34 @@
 <link rel="stylesheet" href="/css/brand.css">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"照片备份到移动硬盘：一份实用指南","description":"如何正确地把家庭照片备份到移动硬盘：选硬盘、文件系统、按日期整理、自动备份，以及避免数据丢失的好习惯。","image":"https://lomorage.com/img/blog/set_wd_as_backup/set_wd_as_backup.jpg","datePublished":"2026-11-25","dateModified":"2026-11-25","inLanguage":"zh-CN","mainEntityOfPage":"https://lomorage.com/zh/blog/2026/11/25/external-hard-drive-photo-backup/","url":"https://lomorage.com/zh/blog/2026/11/25/external-hard-drive-photo-backup/","keywords":"移动硬盘, 照片备份, 冗余备份, 硬盘","author":{"@type":"Organization","name":"Lomorage Team","url":"https://lomorage.com/"},"publisher":{"@type":"Organization","@id":"https://lomorage.com/#organization","name":"Lomorage","url":"https://lomorage.com/","logo":"https://lomorage.com/img/brand/memory-embrace-256.png","sameAs":["https://github.com/lomorage"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lomorage","item":"https://lomorage.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://lomorage.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"照片备份到移动硬盘：一份实用指南","item":"https://lomorage.com/zh/blog/2026/11/25/external-hard-drive-photo-backup/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"用移动硬盘备份照片靠谱吗？","acceptedAnswer":{"@type":"Answer","text":"作为备份方案的一部分是靠谱的。移动硬盘便宜、自己掌控，但任何一块硬盘都可能损坏，所以至少要在另一台设备上再存一份。"}},{"@type":"Question","name":"照片备份盘用什么文件系统？","acceptedAnswer":{"@type":"Answer","text":"用电脑支持最好的：Windows 用 NTFS，Mac 用 APFS，需要两边通用就用 exFAT。树莓派上的 Lomorage 支持 vfat、exfat、ext2/3/4、hfsplus 和 ntfs，已有数据的硬盘不需要重新格式化。"}},{"@type":"Question","name":"移动硬盘能用多久？","acceptedAnswer":{"@type":"Answer","text":"通常几年，但因型号和使用情况而异。请在硬盘老化前更换，并定期检查备份，尽早发现问题。"}}]}]}</script>
+<!-- Google Analytics 4 (WTAO Websites) + conversion events -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6T3BNE1S5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6T3BNE1S5T');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href || '';
+    var store = null;
+    if (href.indexOf('play.google.com') !== -1) store = 'google_play';
+    else if (href.indexOf('apps.apple.com') !== -1) store = 'app_store';
+    else if (href.indexOf('microsoft.com') !== -1 && href.indexOf('store') !== -1) store = 'microsoft_store';
+    if (store) {
+      gtag('event', 'store_click', {store: store, link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    } else if (/\.(exe|dmg|zip|msi)(\?|$)/i.test(href) || href.indexOf('/download') !== -1) {
+      gtag('event', 'download_click', {link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    }
+  });
+  document.addEventListener('copy', function () {
+    var text = String(window.getSelection() || '');
+    if (text.indexOf('install.ps1') !== -1 || text.indexOf('install.sh') !== -1) {
+      gtag('event', 'install_command_copy', {platform: text.indexOf('install.ps1') !== -1 ? 'windows' : 'mac', page_path: location.pathname});
+    }
+  });
+</script>
 </head>
 
 <body>

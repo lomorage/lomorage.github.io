@@ -14,6 +14,34 @@
 <link rel="stylesheet" href="/css/brand.css">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"家庭照片 3-2-1 备份原则：简单易懂的实操方案","description":"什么是 3-2-1 备份原则？家庭照片怎么做到 3 份副本、2 种设备、1 份异地？一套低成本、易维护的实操方案。","image":"https://lomorage.com/img/home/mountains.jpg","datePublished":"2026-11-24","dateModified":"2026-11-24","inLanguage":"zh-CN","mainEntityOfPage":"https://lomorage.com/zh/blog/2026/11/24/321-backup-family-photos/","url":"https://lomorage.com/zh/blog/2026/11/24/321-backup-family-photos/","keywords":"3-2-1备份, 照片备份, 冗余备份, 移动硬盘","author":{"@type":"Organization","name":"Lomorage Team","url":"https://lomorage.com/"},"publisher":{"@type":"Organization","@id":"https://lomorage.com/#organization","name":"Lomorage","url":"https://lomorage.com/","logo":"https://lomorage.com/img/brand/memory-embrace-256.png","sameAs":["https://github.com/lomorage"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lomorage","item":"https://lomorage.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://lomorage.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"家庭照片 3-2-1 备份原则：简单易懂的实操方案","item":"https://lomorage.com/zh/blog/2026/11/24/321-backup-family-photos/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"什么是 3-2-1 备份原则？","acceptedAnswer":{"@type":"Answer","text":"保留 3 份数据副本，存放在 2 种不同的存储设备上，其中 1 份放在异地。对照片来说，通常是手机或主硬盘上的原图、家里另一块硬盘上的副本，以及放在别处的一份。"}},{"@type":"Question","name":"RAID 或镜像 NAS 算备份吗？","acceptedAnswer":{"@type":"Answer","text":"不算。RAID 只能防止单块硬盘损坏，误删、勒索病毒或电涌会同时影响所有镜像盘，仍然需要一份独立的副本。"}},{"@type":"Question","name":"多久检查一次照片备份？","acceptedAnswer":{"@type":"Answer","text":"建议每隔几个月检查一次：从每份副本中打开几张新旧照片和视频，确认还能正常打开。"}}]}]}</script>
+<!-- Google Analytics 4 (WTAO Websites) + conversion events -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6T3BNE1S5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6T3BNE1S5T');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href || '';
+    var store = null;
+    if (href.indexOf('play.google.com') !== -1) store = 'google_play';
+    else if (href.indexOf('apps.apple.com') !== -1) store = 'app_store';
+    else if (href.indexOf('microsoft.com') !== -1 && href.indexOf('store') !== -1) store = 'microsoft_store';
+    if (store) {
+      gtag('event', 'store_click', {store: store, link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    } else if (/\.(exe|dmg|zip|msi)(\?|$)/i.test(href) || href.indexOf('/download') !== -1) {
+      gtag('event', 'download_click', {link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    }
+  });
+  document.addEventListener('copy', function () {
+    var text = String(window.getSelection() || '');
+    if (text.indexOf('install.ps1') !== -1 || text.indexOf('install.sh') !== -1) {
+      gtag('event', 'install_command_copy', {platform: text.indexOf('install.ps1') !== -1 ? 'windows' : 'mac', page_path: location.pathname});
+    }
+  });
+</script>
 </head>
 
 <body>

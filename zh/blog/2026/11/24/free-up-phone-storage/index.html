@@ -14,6 +14,34 @@
 <link rel="stylesheet" href="/css/brand.css">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"手机内存不足？不丢照片地清理 iPhone 和安卓存储空间","description":"手机存储空间满了怎么办？先备份原图、确认无误，再清理大视频、重复和相似照片，安全释放 iPhone 和安卓手机空间。","image":"https://lomorage.com/img/home/coast.jpg","datePublished":"2026-11-24","dateModified":"2026-11-24","inLanguage":"zh-CN","mainEntityOfPage":"https://lomorage.com/zh/blog/2026/11/24/free-up-phone-storage/","url":"https://lomorage.com/zh/blog/2026/11/24/free-up-phone-storage/","keywords":"iPhone, 安卓, 手机空间, 照片备份","author":{"@type":"Organization","name":"Lomorage Team","url":"https://lomorage.com/"},"publisher":{"@type":"Organization","@id":"https://lomorage.com/#organization","name":"Lomorage","url":"https://lomorage.com/","logo":"https://lomorage.com/img/brand/memory-embrace-256.png","sameAs":["https://github.com/lomorage"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lomorage","item":"https://lomorage.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://lomorage.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"手机内存不足？不丢照片地清理 iPhone 和安卓存储空间","item":"https://lomorage.com/zh/blog/2026/11/24/free-up-phone-storage/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"手机里什么最占空间？","acceptedAnswer":{"@type":"Answer","text":"对大多数家庭来说是视频，尤其是 4K 和慢动作视频，其次是大量照片、实况照片和连拍。聊天软件里保存的图片和视频也很占空间。"}},{"@type":"Question","name":"备份后删除手机照片安全吗？","acceptedAnswer":{"@type":"Answer","text":"只有在确认备份已完成、并且能从备份位置正常打开原图之后才安全。对于无可替代的照片，删除前最好再保留一份独立的副本。"}},{"@type":"Question","name":"Lomorage 会自动删除手机上的照片吗？","acceptedAnswer":{"@type":"Answer","text":"不会。“释放空间”需要你主动操作，它只删除已经备份过的大文件。"}}]}]}</script>
+<!-- Google Analytics 4 (WTAO Websites) + conversion events -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6T3BNE1S5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6T3BNE1S5T');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href || '';
+    var store = null;
+    if (href.indexOf('play.google.com') !== -1) store = 'google_play';
+    else if (href.indexOf('apps.apple.com') !== -1) store = 'app_store';
+    else if (href.indexOf('microsoft.com') !== -1 && href.indexOf('store') !== -1) store = 'microsoft_store';
+    if (store) {
+      gtag('event', 'store_click', {store: store, link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    } else if (/\.(exe|dmg|zip|msi)(\?|$)/i.test(href) || href.indexOf('/download') !== -1) {
+      gtag('event', 'download_click', {link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    }
+  });
+  document.addEventListener('copy', function () {
+    var text = String(window.getSelection() || '');
+    if (text.indexOf('install.ps1') !== -1 || text.indexOf('install.sh') !== -1) {
+      gtag('event', 'install_command_copy', {platform: text.indexOf('install.ps1') !== -1 ? 'windows' : 'mac', page_path: location.pathname});
+    }
+  });
+</script>
 </head>
 
 <body>

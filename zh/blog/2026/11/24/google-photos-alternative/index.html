@@ -14,6 +14,34 @@
 <link rel="stylesheet" href="/css/brand.css">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"不用订阅的 Google 相册替代方案：自建家庭私有相册","description":"寻找 Google 相册 / iCloud 的私有替代方案？对比云服务、NAS 和自建相册，了解 Lomorage 如何把原图备份在家里，并支持 AI 搜索。","image":"https://lomorage.com/img/app/lomomobile-gallery.jpg","datePublished":"2026-11-24","dateModified":"2026-11-24","inLanguage":"zh-CN","mainEntityOfPage":"https://lomorage.com/zh/blog/2026/11/24/google-photos-alternative/","url":"https://lomorage.com/zh/blog/2026/11/24/google-photos-alternative/","keywords":"Google相册, 私有云, 照片备份, Lomorage","author":{"@type":"Organization","name":"Lomorage Team","url":"https://lomorage.com/"},"publisher":{"@type":"Organization","@id":"https://lomorage.com/#organization","name":"Lomorage","url":"https://lomorage.com/","logo":"https://lomorage.com/img/brand/memory-embrace-256.png","sameAs":["https://github.com/lomorage"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lomorage","item":"https://lomorage.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://lomorage.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"不用订阅的 Google 相册替代方案：自建家庭私有相册","item":"https://lomorage.com/zh/blog/2026/11/24/google-photos-alternative/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"最好用的自建 Google 相册替代方案是什么？","acceptedAnswer":{"@type":"Answer","text":"取决于技术背景。需要 Docker 和服务器的工具适合爱好者；Lomorage 面向普通家庭，在 Windows 电脑或 Mac 上一条命令即可安装，也支持群晖、Unraid、Docker 和树莓派。"}},{"@type":"Question","name":"自建相册还能搜索照片吗？","acceptedAnswer":{"@type":"Answer","text":"Lomorage 支持按场景、人物、地点以及图片中的文字进行 AI 搜索。AI 可以在手机上本地运行，并可选择把结果同步到自己的服务器。"}},{"@type":"Question","name":"可以同时继续使用 Google 相册或 iCloud 吗？","acceptedAnswer":{"@type":"Answer","text":"可以。很多家庭保留云服务图个方便，再加一份自己掌控的家庭备份。两份独立的副本比一份更安全。"}}]}]}</script>
+<!-- Google Analytics 4 (WTAO Websites) + conversion events -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6T3BNE1S5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6T3BNE1S5T');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href || '';
+    var store = null;
+    if (href.indexOf('play.google.com') !== -1) store = 'google_play';
+    else if (href.indexOf('apps.apple.com') !== -1) store = 'app_store';
+    else if (href.indexOf('microsoft.com') !== -1 && href.indexOf('store') !== -1) store = 'microsoft_store';
+    if (store) {
+      gtag('event', 'store_click', {store: store, link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    } else if (/\.(exe|dmg|zip|msi)(\?|$)/i.test(href) || href.indexOf('/download') !== -1) {
+      gtag('event', 'download_click', {link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    }
+  });
+  document.addEventListener('copy', function () {
+    var text = String(window.getSelection() || '');
+    if (text.indexOf('install.ps1') !== -1 || text.indexOf('install.sh') !== -1) {
+      gtag('event', 'install_command_copy', {platform: text.indexOf('install.ps1') !== -1 ? 'windows' : 'mac', page_path: location.pathname});
+    }
+  });
+</script>
 </head>
 
 <body>

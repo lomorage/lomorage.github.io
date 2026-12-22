@@ -14,6 +14,34 @@
 <link rel="stylesheet" href="/css/brand.css">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"安卓手机照片如何自动备份到电脑（Windows / Mac）","description":"通过 Wi-Fi 把安卓手机的照片和视频原图自动备份到 Windows 电脑或 Mac，不用订阅云服务。附详细设置步骤和后台备份技巧。","image":"https://lomorage.com/img/home/coast.jpg","datePublished":"2026-11-24","dateModified":"2026-11-24","inLanguage":"zh-CN","mainEntityOfPage":"https://lomorage.com/zh/blog/2026/11/24/backup-android-photos-to-computer/","url":"https://lomorage.com/zh/blog/2026/11/24/backup-android-photos-to-computer/","keywords":"安卓, 照片备份, Windows, Mac, Lomorage","author":{"@type":"Organization","name":"Lomorage Team","url":"https://lomorage.com/"},"publisher":{"@type":"Organization","@id":"https://lomorage.com/#organization","name":"Lomorage","url":"https://lomorage.com/","logo":"https://lomorage.com/img/brand/memory-embrace-256.png","sameAs":["https://github.com/lomorage"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lomorage","item":"https://lomorage.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://lomorage.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"安卓手机照片如何自动备份到电脑（Windows / Mac）","item":"https://lomorage.com/zh/blog/2026/11/24/backup-android-photos-to-computer/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"不用云相册，怎么把安卓照片备份到电脑？","acceptedAnswer":{"@type":"Answer","text":"可以用数据线拷贝，也可以安装家庭照片备份软件。使用 Lomorage：在 Windows 电脑或 Mac 上安装免费桌面端，在安卓手机上安装 LomoMobile，扫描设置二维码后，照片就会通过 Wi-Fi 备份。"}},{"@type":"Question","name":"微信图片、截图等文件夹也能备份吗？","acceptedAnswer":{"@type":"Answer","text":"可以。在安卓上可以选择要备份的文件夹，比如相机、截图或聊天软件的文件夹。"}},{"@type":"Question","name":"电脑需要一直开着吗？","acceptedAnswer":{"@type":"Answer","text":"备份时电脑或 NAS 需要开机并能连上。如果希望随时都能备份，可以考虑把 Lomorage 装在一直开机的 NAS 或树莓派上。"}}]}]}</script>
+<!-- Google Analytics 4 (WTAO Websites) + conversion events -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6T3BNE1S5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6T3BNE1S5T');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href || '';
+    var store = null;
+    if (href.indexOf('play.google.com') !== -1) store = 'google_play';
+    else if (href.indexOf('apps.apple.com') !== -1) store = 'app_store';
+    else if (href.indexOf('microsoft.com') !== -1 && href.indexOf('store') !== -1) store = 'microsoft_store';
+    if (store) {
+      gtag('event', 'store_click', {store: store, link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    } else if (/\.(exe|dmg|zip|msi)(\?|$)/i.test(href) || href.indexOf('/download') !== -1) {
+      gtag('event', 'download_click', {link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    }
+  });
+  document.addEventListener('copy', function () {
+    var text = String(window.getSelection() || '');
+    if (text.indexOf('install.ps1') !== -1 || text.indexOf('install.sh') !== -1) {
+      gtag('event', 'install_command_copy', {platform: text.indexOf('install.ps1') !== -1 ? 'windows' : 'mac', page_path: location.pathname});
+    }
+  });
+</script>
 </head>
 
 <body>

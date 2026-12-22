@@ -14,6 +14,34 @@
 <link rel="stylesheet" href="/css/brand.css">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"帮爸妈设置手机照片备份，让他们什么都不用管","description":"帮父母和长辈自动备份手机照片：一次设置，每人独立账号，扫码登录，没有月费，长辈零操作。","image":"https://lomorage.com/img/home/family.jpg","datePublished":"2026-11-25","dateModified":"2026-11-25","inLanguage":"zh-CN","mainEntityOfPage":"https://lomorage.com/zh/blog/2026/11/25/photo-backup-for-parents/","url":"https://lomorage.com/zh/blog/2026/11/25/photo-backup-for-parents/","keywords":"家庭, 照片备份, 父母, Lomorage","author":{"@type":"Organization","name":"Lomorage Team","url":"https://lomorage.com/"},"publisher":{"@type":"Organization","@id":"https://lomorage.com/#organization","name":"Lomorage","url":"https://lomorage.com/","logo":"https://lomorage.com/img/brand/memory-embrace-256.png","sameAs":["https://github.com/lomorage"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lomorage","item":"https://lomorage.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://lomorage.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"帮爸妈设置手机照片备份，让他们什么都不用管","item":"https://lomorage.com/zh/blog/2026/11/25/photo-backup-for-parents/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"最适合老人的照片备份方式是什么？","acceptedAnswer":{"@type":"Answer","text":"设置一次后就能自动运行的方式。使用 Lomorage，你只需设置一次存储，为父母各建一个账号，他们扫码登录手机 App，之后就会按计划自动备份。"}},{"@type":"Question","name":"父母需要和我住在一起吗？","acceptedAnswer":{"@type":"Answer","text":"设置和登录需要在服务器所在的家庭网络中进行。如果要从另一个家备份，可以在那里单独搭一台 Lomorage 服务器，或配置外网访问，详见外网访问指南。"}},{"@type":"Question","name":"每位家人的照片能分开吗？","acceptedAnswer":{"@type":"Answer","text":"可以。每人都有自己的账号，照片保存在各自的图库里。"}}]}]}</script>
+<!-- Google Analytics 4 (WTAO Websites) + conversion events -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6T3BNE1S5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6T3BNE1S5T');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href || '';
+    var store = null;
+    if (href.indexOf('play.google.com') !== -1) store = 'google_play';
+    else if (href.indexOf('apps.apple.com') !== -1) store = 'app_store';
+    else if (href.indexOf('microsoft.com') !== -1 && href.indexOf('store') !== -1) store = 'microsoft_store';
+    if (store) {
+      gtag('event', 'store_click', {store: store, link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    } else if (/\.(exe|dmg|zip|msi)(\?|$)/i.test(href) || href.indexOf('/download') !== -1) {
+      gtag('event', 'download_click', {link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    }
+  });
+  document.addEventListener('copy', function () {
+    var text = String(window.getSelection() || '');
+    if (text.indexOf('install.ps1') !== -1 || text.indexOf('install.sh') !== -1) {
+      gtag('event', 'install_command_copy', {platform: text.indexOf('install.ps1') !== -1 ? 'windows' : 'mac', page_path: location.pathname});
+    }
+  });
+</script>
 </head>
 
 <body>

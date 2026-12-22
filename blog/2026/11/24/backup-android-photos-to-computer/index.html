@@ -14,6 +14,34 @@
 <link rel="stylesheet" href="/css/brand.css">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"How to Automatically Back Up Android Photos to Your PC or Mac","description":"Back up Android photos and videos to a Windows PC or Mac automatically over Wi-Fi, in original quality, with no cloud subscription. Step-by-step setup.","image":"https://lomorage.com/img/home/coast.jpg","datePublished":"2026-11-24","dateModified":"2026-11-24","inLanguage":"en","mainEntityOfPage":"https://lomorage.com/blog/2026/11/24/backup-android-photos-to-computer/","url":"https://lomorage.com/blog/2026/11/24/backup-android-photos-to-computer/","keywords":"Android, photo backup, Windows, Mac, Lomorage","author":{"@type":"Organization","name":"Lomorage Team","url":"https://lomorage.com/"},"publisher":{"@type":"Organization","@id":"https://lomorage.com/#organization","name":"Lomorage","url":"https://lomorage.com/","logo":"https://lomorage.com/img/brand/memory-embrace-256.png","sameAs":["https://github.com/lomorage"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lomorage","item":"https://lomorage.com/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://lomorage.com/blog/"},{"@type":"ListItem","position":3,"name":"How to Automatically Back Up Android Photos to Your PC or Mac","item":"https://lomorage.com/blog/2026/11/24/backup-android-photos-to-computer/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I back up Android photos to my computer without Google Photos?","acceptedAnswer":{"@type":"Answer","text":"You can copy them over USB, or install a home photo backup app. With Lomorage, install the free desktop app on a Windows PC or Mac, install LomoMobile on the Android phone, scan the setup code, and photos back up over Wi-Fi."}},{"@type":"Question","name":"Can I back up WhatsApp, screenshots and other folders too?","acceptedAnswer":{"@type":"Answer","text":"Yes. On Android you choose which folders to include in the backup, such as Camera, Screenshots or messaging app folders."}},{"@type":"Question","name":"Does my computer need to stay on?","acceptedAnswer":{"@type":"Answer","text":"Your computer or NAS needs to be on and reachable during backup. If you want backups at any hour, consider running Lomorage on a NAS or Raspberry Pi that stays on."}}]}]}</script>
+<!-- Google Analytics 4 (WTAO Websites) + conversion events -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6T3BNE1S5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6T3BNE1S5T');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href || '';
+    var store = null;
+    if (href.indexOf('play.google.com') !== -1) store = 'google_play';
+    else if (href.indexOf('apps.apple.com') !== -1) store = 'app_store';
+    else if (href.indexOf('microsoft.com') !== -1 && href.indexOf('store') !== -1) store = 'microsoft_store';
+    if (store) {
+      gtag('event', 'store_click', {store: store, link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    } else if (/\.(exe|dmg|zip|msi)(\?|$)/i.test(href) || href.indexOf('/download') !== -1) {
+      gtag('event', 'download_click', {link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    }
+  });
+  document.addEventListener('copy', function () {
+    var text = String(window.getSelection() || '');
+    if (text.indexOf('install.ps1') !== -1 || text.indexOf('install.sh') !== -1) {
+      gtag('event', 'install_command_copy', {platform: text.indexOf('install.ps1') !== -1 ? 'windows' : 'mac', page_path: location.pathname});
+    }
+  });
+</script>
 </head>
 
 <body>

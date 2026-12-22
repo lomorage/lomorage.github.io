@@ -14,6 +14,34 @@
 <link rel="stylesheet" href="/css/brand.css">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"用树莓派搭建低功耗家庭照片备份服务器","description":"用树莓派加一块 USB 硬盘，借助 Lomorage 打造全天在线的家庭照片备份服务器：购买清单、安装步骤和稳定运行技巧。","image":"https://lomorage.com/img/blog/raspberrypi-hd/power-hub-adafruit.jpg","datePublished":"2026-11-25","dateModified":"2026-11-25","inLanguage":"zh-CN","mainEntityOfPage":"https://lomorage.com/zh/blog/2026/11/25/raspberry-pi-photo-server/","url":"https://lomorage.com/zh/blog/2026/11/25/raspberry-pi-photo-server/","keywords":"树莓派, 照片备份, 私有云, Lomorage","author":{"@type":"Organization","name":"Lomorage Team","url":"https://lomorage.com/"},"publisher":{"@type":"Organization","@id":"https://lomorage.com/#organization","name":"Lomorage","url":"https://lomorage.com/","logo":"https://lomorage.com/img/brand/memory-embrace-256.png","sameAs":["https://github.com/lomorage"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lomorage","item":"https://lomorage.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://lomorage.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"用树莓派搭建低功耗家庭照片备份服务器","item":"https://lomorage.com/zh/blog/2026/11/25/raspberry-pi-photo-server/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"树莓派性能够用来备份照片吗？","acceptedAnswer":{"@type":"Answer","text":"备份和浏览完全够用。Lomorage 已在树莓派 4B、3B+、Zero W 和 2B 上测试过，新型号性能更好。LomoMobile 的 AI 搜索可以在手机上运行，不需要树莓派承担重活。"}},{"@type":"Question","name":"搭建树莓派照片服务器需要准备什么？","acceptedAnswer":{"@type":"Answer","text":"树莓派主板、稳定的电源、16 GB 以上的 microSD 卡、USB 硬盘，最好再加一个带电源的 USB 分线器和一根网线。"}},{"@type":"Question","name":"如果 microSD 卡坏了，照片会丢吗？","acceptedAnswer":{"@type":"Answer","text":"不会。照片存在硬盘上，数据库也会备份到硬盘。重新烧录系统并恢复数据库即可，具体步骤见 Lomorage 常见问题。"}}]}]}</script>
+<!-- Google Analytics 4 (WTAO Websites) + conversion events -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6T3BNE1S5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6T3BNE1S5T');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href || '';
+    var store = null;
+    if (href.indexOf('play.google.com') !== -1) store = 'google_play';
+    else if (href.indexOf('apps.apple.com') !== -1) store = 'app_store';
+    else if (href.indexOf('microsoft.com') !== -1 && href.indexOf('store') !== -1) store = 'microsoft_store';
+    if (store) {
+      gtag('event', 'store_click', {store: store, link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    } else if (/\.(exe|dmg|zip|msi)(\?|$)/i.test(href) || href.indexOf('/download') !== -1) {
+      gtag('event', 'download_click', {link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    }
+  });
+  document.addEventListener('copy', function () {
+    var text = String(window.getSelection() || '');
+    if (text.indexOf('install.ps1') !== -1 || text.indexOf('install.sh') !== -1) {
+      gtag('event', 'install_command_copy', {platform: text.indexOf('install.ps1') !== -1 ? 'windows' : 'mac', page_path: location.pathname});
+    }
+  });
+</script>
 </head>
 
 <body>
